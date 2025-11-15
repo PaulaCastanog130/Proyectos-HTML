@@ -1,0 +1,121 @@
+.destacado {
+    background-color: cadetblue;
+    color: rgb(199, 15, 15);
+    padding: 10px;
+    border-radius: 3px;
+    font-weight: bold;
+
+}
+
+body {
+    background-image: url(concepto-de-collage-de-control-de-calidad-estandar.jpg);
+    line-height: 1.6;
+    font-family: "Poppins", sans-serif;
+    margin: 2px;
+    padding: 10px
+}
+
+#titulos {
+    background-color: blanchedalmond;
+    text-align: center;
+}
+
+p {
+    color: rgb(26, 24, 24);
+    font: size 20px
+}
+
+.intro {
+    font-size: 22px;
+    line-height: 1.8;
+    font-weight: 500;
+    color: rgb(26, 24, 24);
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(7, 28, 97);
+    font-style: italic;
+
+}
+
+img {
+    margin: auto;
+    padding: 20px;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h2,
+h3 {
+    font-family: Verdana sans-serif;
+    color: rgb(21, 54, 11);
+}
+
+nav a {
+    color: #003366;
+    text-decoration: none;
+}
+
+nav a:hover {
+    font-size: 18px;
+    color: rgb(28, 29, 28);
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+aside {
+    flex: 1;
+    margin: 10px;
+    padding: 20px;
+    background-color: #f0f0f5;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+a,
+button {
+    transition: all 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+@media screen {
+    
+}
